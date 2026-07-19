@@ -73,15 +73,15 @@ def get_player_info(uid):
     print("⏳ Fetching data...\n")
     
     cookies = {
-        '_ga': 'GA1.1.2123120599.1674510784',
-        '_fbp': 'fb.1.1674510785537.363500115',
-        '_ga_7JZFJ14B0B': 'GS1.1.1674510784.1.1.1674510789.0.0.0',
+        '_ga': 'GA1.1.1888232907.1784476251',
+        '_fbp': 'fb.1.1784476254609.426618107901467136',
+        '_ga_9F1KGGRJHY': 'GS2.1.s1784476250$o1$g1$t1784478261$j14$l0$h0',
         'source': 'mb',
-        'region': 'MA',
-        'language': 'ar',
-        '_ga_TVZ1LG7BEB': 'GS1.1.1674930050.3.1.1674930171.0.0.0',
-        'datadome': '6h5F5cx_GpbuNtAkftMpDjsbLcL3op_5W5Z-npxeT_qcEe_7pvil2EuJ6l~JlYDxEALeyvKTz3~LyC1opQgdP~7~UDJ0jYcP5p20IQlT3aBEIKDYLH~cqdfXnnR6FAL0',
-        'session_key': 'efwfzwesi9ui8drux4pmqix4cosane0y',
+        'region': 'MY',
+        'language': 'en',
+        'mspid2': '8d5f934c47edce49ca9790f8511bc402',
+        'datadome': 'eRO01gj9QPAGBWX8h0xgSHWPCgsd80oaMvZv7VKxGUWH5ALsRAeW0vc~K6KPXLmmwKbJagFva0oc0C5R4hQwdEayjaO4hrBxxXjvkQE1o9zJZcIXg3a_O6p8iARihRKL',
+        'session_key': 'olpqtf7sm3vgh2ti2c7r3su8tp7035wl',
     }
 
     headers = {
