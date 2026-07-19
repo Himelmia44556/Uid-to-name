@@ -87,25 +87,24 @@ def get_player_info(uid):
     headers = {
         'Accept-Language': 'en-US,en;q=0.9',
         'Connection': 'keep-alive',
-        'Origin': 'https://shop2game.com',
-        'Referer': 'https://shop2game.com/app/100067/idlogin',
-        'User-Agent': 'Mozilla/5.0 (Linux; Android 11; Redmi Note 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/107.0.0.0 Mobile Safari/537.36',
+        'Origin': 'https://shop.garena.my',
+        'Referer': 'https://shop.garena.my/?channel=202953',
+        'User-Agent': 'Mozilla/5.0 (Linux; Android 10; K)AppleWebKit/537.36 (KHTML, like Gecko)Chrome/139.0.0.0 Safari/537.36',
         'accept': 'application/json',
         'content-type': 'application/json',
-        'sec-ch-ua': '"Chromium";v="107", "Not=A?Brand";v="24"',
-        'sec-ch-ua-mobile': '?1',
+        'sec-ch-ua': '"Chromium",v="139", "Not;A=Brand",v="99"',
+        'sec-ch-ua-mobile': '?0',
         'sec-ch-ua-platform': '"Android"',
-        'x-datadome-clientid': '6h5F5cx_GpbuNtAkftMpDjsbLcL3op_5W5Z-npxeT_qcEe_7pvil2EuJ6l~JlYDxEALeyvKTz3~LyC1opQgdP~7~UDJ0jYcP5p20IQlT3aBEIKDYLH~cqdfXnnR6FAL0',
+        'x-datadome-clientid': 'eRO01gj9QPAGBWX8h0xgSHWPCgsd80oaMvZv7VKxGUWH5ALsRAeW0vc~K6KPXLmmwKbJagFva0oc0C5R4hQwdEayjaO4hrBxxXjvkQE1o9zJZcIXg3a_O6p8iARihRKL',
     }
 
     json_data = {
         'app_id': 100067,
         'login_id': uid,
-        'app_server_id': 0,
     }
 
     try:
-        res = requests.post('https://shop2game.com/api/auth/player_id_login',
+        res = requests.post('https://shop.garena.my/api/auth/player_id_login',
                           cookies=cookies, headers=headers, json=json_data)
 
         if res.status_code != 200 or not res.json().get('nickname'):
